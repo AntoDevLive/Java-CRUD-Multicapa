@@ -1,4 +1,4 @@
-# CRUD de Usuarios con Arquitectura Multicapa en Spring Boot
+# CRUD con Arquitectura Multicapa en Spring Boot
 
 ## 📖 Descripción
 
